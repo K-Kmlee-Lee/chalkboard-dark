@@ -1,0 +1,5 @@
+{
+  "name": "chalkboard-dark",
+  "owner": { "name": "k-kmlee-lee" },
+  "plugins": [{ "name": "chalkboard-dark", "source": "./" }]
+}
